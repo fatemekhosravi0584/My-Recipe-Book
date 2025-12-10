@@ -1,0 +1,17 @@
+RECIPES
+1
+fried fries
+3
+4.000000
+pcs
+potato
+10.000000
+g
+salt
+1.000000
+tbsp
+piper
+2
+10
+delicious food
+fry your potato in oil and after that add salt and piper
